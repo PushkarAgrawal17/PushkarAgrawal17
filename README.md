@@ -1,133 +1,96 @@
-<h1 align="center">Hi, I'm Pushkar Agrawal</h1>
+<div>
+  
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=Pushkar%20Agrawal&fontSize=50&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=Full-Stack%20Developer%20•%20AI/ML%20•%20Generative%20AI&descAlignY=65&color=0:667eea,100:764ba2"/>
+</div>
 
-<h3 align="center">
-I build real-time systems and AI-powered applications
-</h3>
 
 <p align="center">
-Focused on performance, scalability, and real-world impact ⚡
+  <a href="https://linkedin.com/in/pushkaragrawal17">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:pushkaragrawal1702@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/PushkarAgrawal17">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
 </p>
 
----
-
-## About Me
-
-- B.Tech IT @ JIIT (2024–2028)  
-- Focused on **real-time systems + backend architecture**  
-- Building **AI-driven applications with practical use-cases**  
-- Solved **250+ DSA problems** (LeetCode)  
-- Currently learning **advanced ML & system design**
+</div>
 
 ---
 
-## Tech Stack
+## 👨‍💻 About Me
 
-**Languages:**
-`Python` `C++` `JavaScript`
+🎓 **B.Tech CSE @ JIIT Noida (2024–2028)**
 
-**AI/ML:**
-`Scikit-learn` `Tensorflow` `NumPy` `Pandas` `Matplotlib`
+I'm passionate about backend engineering, AI systems, and developer tools. I enjoy building scalable applications, real-time systems, and practical AI-powered solutions that solve real-world problems.
 
-**Web Development:**
-`React` `Node.js` `Express`
-
-**Databases:**
-`MongoDB` `PostgreSQL` `MySQL`
-
-
---- 
-
-## Featured Projects
-
-<table>
-<tr>
-<th>Project</th>
-<th>Description</th>
-<th>Tech Stack</th>
-</tr>
-
-<tr>
-<td><b>🧠 CRUX (2nd Place - HackNight)</b></td>
-<td>
-Built a full-stack, real-time AI conversation trainer using FastAPI and WebSockets; integrated bi-directional audio streaming with Deepgram (STT/TTS), dynamic scenario generation, and AI-driven evaluation using Gemini API.
-
-🔗 https://github.com/PushkarAgrawal17/CRUX-Conversation-that-defines
-
-</td>
-<td>
-
-FastAPI • WebSockets • Gemini • Deepgram • MongoDB • JavaScript
-
-</td>
-</tr>
-
-<tr>
-<td><b>🚀 Gatedrop (1st Place - IEEE Lumina Hackathon)</b></td>
-<td>
-Developed a full-stack, real-time campus delivery platform using React, Node.js, and Socket.io; implemented live job marketplace, real-time runner tracking, OTP-based authentication, and event-driven wallet system.
-
-🔗 https://github.com/PushkarAgrawal17/GATEDROP
-</td>
-<td>
-
-React • Node.js • Express • Socket.io • MongoDB • JWT
-
-</td>
-</tr>
-
-<tr>
-<td><b>📊 Breast Cancer Classification</b></td>
-<td>
-Built and evaluated ML models (Logistic Regression, Decision Tree) with overfitting analysis, achieving high accuracy using structured dataset and proper train-test evaluation.
-</td>
-<td>
-
-Python • Scikit-learn • Pandas • NumPy
-
-</td>
-</tr>
-
-</table>
+Currently exploring **System Design**, **Distributed Systems**, **LLM Applications**, and **AI Agents**.
 
 ---
 
-## LeetCode Stats
+## 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/pushkar_17?theme=dark&font=Baloo&ext=heatmap" />
-</p>
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PushkarAgrawal17&show_icons=true&theme=tokyonight" />
-  <img src="https://streak-stats.demolab.com?user=PushkarAgrawal17&theme=tokyonight" />
-</p>
+| Project | Description | Tech Stack |
+| :------ | :---------- | :--------- |
+| **🚀 Gatedrop** | 🥇 **Winner — IEEE Lumina Hackathon.** A real-time campus delivery platform featuring a live order marketplace, Socket.IO-based tracking, OTP authentication, wallet integration, and an event-driven backend. | React • TypeScript • Node.js • Express • MongoDB • Socket.IO |
+| **🧠 CRUX** | 🥈 **Runner-up — HackNight OSDC.** An AI-powered conversation trainer with real-time voice interaction, speech processing, dynamic scenarios, and AI-driven evaluation. | FastAPI • WebSockets • Gemini • Deepgram • MongoDB |
+| **📄 ResumeMate** | AI-powered resume optimization platform that analyzes resumes against job descriptions, improves ATS compatibility, identifies skill gaps, and generates personalized suggestions. | React • FastAPI • Gemini • PostgreSQL |
+| **📧 MailWise** | AI email assistant that categorizes emails, extracts calendar events, generates reply drafts, and automates workflows using n8n and Gemini. | n8n • Gemini API • Gmail API • Google Calendar API |
+| **🔍 XSight** *(In Progress)* | AI-powered repository understanding platform that combines AST parsing, knowledge graphs, semantic search, and RAG to help developers understand large codebases. | Python • Tree-sitter • NetworkX • Gemini API • PostgreSQL |
 
 ---
 
-<h2>Most Used Languages</h2>
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PushkarAgrawal17&layout=compact&theme=tokyonight" />
-</p>
+**Languages**
+
+`C++` • `Python` • `JavaScript` • `TypeScript`
+
+**Frontend**
+
+`React` • `Tailwind CSS` • `HTML` • `CSS`
+
+**Backend**
+
+`Node.js` • `Express` • `FastAPI`
+
+**AI / ML**
+
+`TensorFlow` • `Scikit-learn` • `LangChain` • `LangGraph` • `Deepgram` • `NLP` • `RAG`
+
+**Databases**
+
+`MongoDB` • `PostgreSQL` • `MySQL`
+
+**Tools**
+
+`Git` • `GitHub` • `Docker` • `Postman` • `n8n` • `Socket.IO`
 
 ---
 
-<h2 align="center">Let's Connect</h2>
+## 🏆 Achievements
+
+- 🥇 Winner — IEEE Lumina Hackathon
+- 🥈 Runner-up — HackNight OSDC
+- 💻 Solved **350+ DSA Problems on LeetCode**
+
+---
+
+## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/pushkaragrawal17">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  
+
   <a href="mailto:pushkaragrawal1702@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  
+
   <a href="https://github.com/PushkarAgrawal17">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
