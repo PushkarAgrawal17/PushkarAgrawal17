@@ -45,29 +45,17 @@ Currently exploring **System Design**, **Distributed Systems**, **LLM Applicatio
 
 ## 🛠️ Tech Stack
 
-**Languages**
+**Languages:** `C++` • `Python` • `JavaScript` • `TypeScript`
 
-`C++` • `Python` • `JavaScript` • `TypeScript`
+**Frontend:** `React` • `Tailwind CSS` • `HTML` • `CSS`
 
-**Frontend**
+**Backend:** `Node.js` • `Express` • `FastAPI`
 
-`React` • `Tailwind CSS` • `HTML` • `CSS`
+**AI / ML:** `TensorFlow` • `Scikit-learn` • `LangChain` • `LangGraph` • `Deepgram` • `NLP` • `RAG`
 
-**Backend**
+**Databases:** `MongoDB` • `PostgreSQL` • `MySQL`
 
-`Node.js` • `Express` • `FastAPI`
-
-**AI / ML**
-
-`TensorFlow` • `Scikit-learn` • `LangChain` • `LangGraph` • `Deepgram` • `NLP` • `RAG`
-
-**Databases**
-
-`MongoDB` • `PostgreSQL` • `MySQL`
-
-**Tools**
-
-`Git` • `GitHub` • `Docker` • `Postman` • `n8n` • `Socket.IO`
+**Tools:** `Git` • `GitHub` • `Flask` • `Docker` • `Postman` • `n8n` • `Socket.IO`
 
 ---
 
